@@ -49,33 +49,52 @@ d)	Steps to Clean Up (Terminate the Instance)
 
 
 Snap Shots:
- 
-
 Snap Shot 1: Simple Storage Service (S3)
- 
-
 Snap Shot 2:  EC2 (Elastic Compute Cloud) – Instance
 
 
 
+<img width="1920" height="1200" alt="Screenshot (274)" src="https://github.com/user-attachments/assets/64ac6bc4-40cf-42f2-87f0-3e073a7605c4" />
+
+<img width="1920" height="1200" alt="Screenshot (275)" src="https://github.com/user-attachments/assets/9b65614f-3008-4d37-87e2-147ddeef7dce" />
+
+<img width="1920" height="1200" alt="Screenshot (276)" src="https://github.com/user-attachments/assets/c6129a1b-5b8e-48c6-9923-28630b9319f9" />
+
+<img width="1920" height="1200" alt="Screenshot (277)" src="https://github.com/user-attachments/assets/6f888d65-b305-4f78-8b23-f5d34bda5060" />
+
+
+
+<img width="1920" height="1200" alt="Screenshot (278)" src="https://github.com/user-attachments/assets/af9f1c0d-152d-41aa-9ac1-c47a18a8bacb" />
 
 
 
 
+<img width="1920" height="1200" alt="Screenshot (279)" src="https://github.com/user-attachments/assets/1115f436-8633-401f-ab1c-d4796059a111" />
+
+
+<img width="1920" height="1200" alt="Screenshot (280)" src="https://github.com/user-attachments/assets/4dc1286a-f64b-431d-992b-a4af37a56b4c" />
 
 
 
 
+<img width="1920" height="1200" alt="Screenshot (281)" src="https://github.com/user-attachments/assets/8caf5d08-3f33-406c-be3e-a628a9166d78" />
 
 
 
 
+<img width="1920" height="1200" alt="Screenshot (282)" src="https://github.com/user-attachments/assets/bb2835a4-7d85-4b5e-a68b-0e629a53796c" />
 
 
+<img width="1920" height="1200" alt="Screenshot (283)" src="https://github.com/user-attachments/assets/6b4b8a7b-626c-45fb-8b72-c1bfd3d5f1fe" />
 
 
+<img width="1920" height="1200" alt="Screenshot (284)" src="https://github.com/user-attachments/assets/dbbd9276-15ad-499f-a04a-fec06972b559" />
 
 
+<img width="1920" height="1200" alt="Screenshot (285)" src="https://github.com/user-attachments/assets/c54e7c01-94aa-44fe-a7e1-a2181f058fa0" />
+
+
+<img width="1920" height="1200" alt="Screenshot (286)" src="https://github.com/user-attachments/assets/69037d6f-0da7-4a7c-afe8-83dbaa5192cf" />
 
 
 
